@@ -1,0 +1,14 @@
+{
+  "name": "Dadnoos",
+  "short_name": "Dadnoos",
+  "start_url": "/c",
+  "display": "standalone",
+  "orientation": "landscape",
+  "description": "Dadnoos Progressive Web App",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "type": "image/png"
+    }
+  ]
+}
